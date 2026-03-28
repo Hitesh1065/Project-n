@@ -1,0 +1,77 @@
+/* src/components/home/movieRow.css */
+
+.row {
+  margin-left: 60px;
+  margin-top: 30px;
+}
+
+.row__title {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+.row__wrapper {
+  position: relative;
+}
+
+.row__movies {
+  display: flex;
+  gap: 10px;
+  overflow-x: scroll;
+  padding: 20px 0;
+
+  scroll-behavior: smooth;
+}
+
+.row__movies::-webkit-scrollbar {
+  display: none;
+}
+
+.row__arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+
+  width: 40px;
+  height: 80px;
+
+  background: rgba(0, 0, 0, 0.6);
+  border: none;
+  color: white;
+  font-size: 2rem;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.row__wrapper:hover .row__arrow {
+  opacity: 1;
+}
+
+.row__arrow.left {
+  left: 0;
+}
+
+.row__arrow.right {
+  right: 0;
+}
+.movieRow {
+  margin-left: 20px;
+  color: white;
+}
+
+.movieRow__title {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.movieRow__posters {
+  display: flex;
+  overflow-x: scroll;
+  padding: 10px 0;
+}
+
+.movieRow__posters::-webkit-scrollbar {
+  display: none;
+}

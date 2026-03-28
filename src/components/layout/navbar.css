@@ -1,0 +1,107 @@
+/* src/components/layout/navbar.css */
+
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 70px;
+  padding: 0 20px;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background-color 0.3s ease;
+  box-sizing: border-box;
+}
+
+.navbar--black {
+  background: transparent;
+}
+
+.navbar__left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.navbar__logoLink {
+  display: inline-flex;
+  align-items: center;
+}
+
+.navbar__logo {
+  width: 100px;
+  display: block;
+  cursor: pointer;
+}
+
+.navbar__navBtn {
+  background: transparent;
+  border: 0;
+  color: #e5e5e5;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 6px 8px;
+  transition: color 0.3s ease;
+}
+
+.navbar__navBtn:hover {
+  color: #b3b3b3;
+}
+
+.navbar__right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.navbar__avatar {
+  width: 35px;
+  border-radius: 4px;
+}
+
+.navbar__logout {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.navbar__logout:hover {
+  background: white;
+  color: black;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0 12px;
+    height: 64px;
+  }
+
+  .navbar__left {
+    gap: 10px;
+  }
+
+  .navbar__logo {
+    width: 85px;
+  }
+
+  .navbar__navBtn {
+    font-size: 13px;
+    padding: 4px 6px;
+  }
+
+  .navbar__avatar {
+    width: 30px;
+  }
+
+  .navbar__logout {
+    padding: 4px 8px;
+    font-size: 12px;
+  }
+}
+
